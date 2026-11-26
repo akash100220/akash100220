@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/akash100220/Akash/main/akash.png" width="190" alt="Amir Hossain Akash" />
 
-# Hi, I'm Amir Hossain Akash 👋
+# Hi, I'm Amir Hossain Akash :wave:
 
 ### Freelance Full Stack Developer
 
@@ -24,11 +24,11 @@ I'm a freelance full stack developer who works directly with clients to take a p
 the first idea to launch. I care about how an interface feels, how the code holds up underneath
 it, and how quickly the result loads for the people using it.
 
-- 🔭 Currently building **fast, accessible web applications** with React, Next.js and Node.js
-- 🌱 Going deeper into **PostgreSQL, Supabase and application security**
-- 💬 Ask me about **React, TypeScript, REST APIs or responsive UI**
-- 🤝 Available for **freelance projects and long-term collaborations**
-- ⚡ I believe **performance, accessibility and security are defaults — not additions**
+- :telescope: Currently building **fast, accessible web applications** with React, Next.js and Node.js
+- :seedling: Going deeper into **PostgreSQL, Supabase and application security**
+- :speech_balloon: Ask me about **React, TypeScript, REST APIs or responsive UI**
+- :handshake: Available for **freelance projects and long-term collaborations**
+- :zap: I believe **performance, accessibility and security are defaults — not additions**
 
 ### Tech I work with
 
